@@ -41,7 +41,7 @@ class Settings(BaseSettings):
             raise ValueError(
                 "JWT_SECRET must be set to a random value of at least "
                 f"{MIN_JWT_SECRET_LENGTH} characters when ENVIRONMENT=production. "
-                'Generate one with: python -c "import secrets; print(secrets.token_urlsafe(48))"'
+                'Generate one with: python3 -c "import secrets; print(secrets.token_urlsafe(48))"'
             )
         return self
 

@@ -19,7 +19,7 @@ docker compose up --build
 Set `ENVIRONMENT=production` when deploying. In production the API **refuses to start** unless `JWT_SECRET` is a random value of at least 32 characters (the placeholder values shipped in this repo are rejected). Generate one with:
 
 ```bash
-python -c "import secrets; print(secrets.token_urlsafe(48))"
+python3 -c "import secrets; print(secrets.token_urlsafe(48))"
 ```
 
 In `development` (the default) the built-in dev secret is allowed so the project runs out of the box.
